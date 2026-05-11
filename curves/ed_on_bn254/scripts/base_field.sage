@@ -4,6 +4,11 @@ assert(modulus.is_prime())
 
 Fp = GF(modulus)
 
+a = 1
+assert(a.is_square())
+d = 9706598848417545097372247223557719406784115219466060233080913168975159366771
+assert(d.is_square() == false)
+
 generator = Fp(0);
 for i in range(0, 20):
     i = Fp(i);
