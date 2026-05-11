@@ -4,6 +4,12 @@ assert(modulus.is_prime())
 
 Fp = GF(modulus)
 
+# Jubjub is complete
+a = Fp(-1)
+assert(a.is_square())
+d = -(Fp(10240)/Fp(10241))
+assert(d.is_square() == false)
+
 generator = Fp(0);
 for i in range(0, 20):
     i = Fp(i);
